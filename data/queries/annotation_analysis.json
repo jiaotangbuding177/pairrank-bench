@@ -1,0 +1,58 @@
+{
+  "total_queries": 1000,
+  "avg_capabilities_per_query": 6.222,
+  "needs_review_count": 839,
+  "capability_distribution": {
+    "semantic_coherence": 1000,
+    "structural_robustness": 1000,
+    "information_density": 1000,
+    "material_integration": 121,
+    "content_depth": 349,
+    "factual_consistency": 779,
+    "instruction_following": 397,
+    "domain_terminology": 768,
+    "long_range_consistency": 808
+  },
+  "domain_distribution": {
+    "academic_engineering": 167,
+    "finance_business": 210,
+    "politics_law": 201,
+    "literature_arts": 183,
+    "education": 111,
+    "advertising_marketing": 128
+  },
+  "language_distribution": {
+    "chinese": 445,
+    "long_context": 713,
+    "bilingual": 257,
+    "english": 555
+  },
+  "avg_confidence": {
+    "semantic_coherence": 0.95,
+    "structural_robustness": 0.9,
+    "information_density": 0.9,
+    "material_integration": 0.8466942148760331,
+    "content_depth": 0.8210601719197708,
+    "factual_consistency": 0.7553273427471117,
+    "instruction_following": 0.8235516372795969,
+    "domain_terminology": 0.7604166666666666,
+    "long_range_consistency": 0.7657797029702971
+  },
+  "capability_clusters": {
+    "language_construction": {
+      "semantic_coherence": 1000,
+      "structural_robustness": 1000,
+      "information_density": 1000
+    },
+    "content_strategy": {
+      "material_integration": 121,
+      "content_depth": 349,
+      "factual_consistency": 779
+    },
+    "environment_adaptation": {
+      "instruction_following": 397,
+      "domain_terminology": 768,
+      "long_range_consistency": 808
+    }
+  }
+}

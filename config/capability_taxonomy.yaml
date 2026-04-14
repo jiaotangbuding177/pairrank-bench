@@ -1,0 +1,316 @@
+# PairRank-Bench v2 taxonomy
+# 9 meta capabilities + WritingBench first-level domain tags
+# Organized by capability clusters: language construction, content strategy,
+# and environment adaptation.
+
+# ============================================================
+# 第一部分：9大元能力维度（用于 am-MLE 排名和排行榜）
+# ============================================================
+
+meta_capabilities:
+  
+  # ========== 能力簇1：默认状态 - 语言构建 ==========
+  # 这些能力通常全局激活，是基础写作能力
+  
+  # 1. 语意连贯性 (Semantic Coherence)
+  semantic_coherence:
+    name: "语意连贯性"
+    description: "文本的语义流畅性、逻辑连贯性和上下文一致性"
+    cluster: "language_construction"  # 语言构建
+    activation: "global"  # 全局激活
+    k_factor: 32
+    keywords: ["连贯", "流畅", "逻辑", "衔接", "过渡", "语义"]
+    
+  # 2. 结构稳健性 (Structural Robustness)
+  structural_robustness:
+    name: "结构稳健性"
+    description: "文档结构的完整性、层次性和组织性"
+    cluster: "language_construction"  # 语言构建
+    activation: "global"  # 通常全局激活
+    k_factor: 32
+    keywords: ["结构", "框架", "大纲", "章节", "层次", "组织"]
+    patterns:
+      - "大纲|提纲|框架"
+      - "章节|段落结构"
+      - "目录|标题"
+    
+  # 3. 信息密度 (Information Density)
+  information_density:
+    name: "信息密度"
+    description: "在有限篇幅内传达信息的效率和精炼程度"
+    cluster: "language_construction"  # 语言构建
+    activation: "global"  # 通常全局激活
+    k_factor: 32
+    keywords: ["精炼", "简洁", "浓缩", "摘要", "提炼", "信息量"]
+    patterns:
+      - "摘要|概要|总结"
+      - "精炼|简洁|凝练"
+      - "\\d+字以内|不超过\\d+字"
+    
+  # ========== 能力簇2：内容策略 ==========
+  # 内容深度、素材融合力、事实一致性
+  # 素材融合视是否有输入而定
+  
+  # 4. 内容深度 (Content Depth)
+  content_depth:
+    name: "内容深度"
+    description: "论证的深入性、分析的透彻性和见解的深刻性"
+    cluster: "content_strategy"  # 内容策略
+    activation: "conditional"
+    trigger_conditions:
+      - subdomain_analysis: true      # 分析类任务
+      - subdomain_opinion: true       # 观点类任务
+      - subdomain_argumentation: true # 论证类任务
+      - requires_depth: true          # 明确要求深度
+    k_factor: 32
+    keywords: ["深入", "透彻", "深刻", "分析", "论证", "洞察"]
+    patterns:
+      - "分析|剖析|解析"
+      - "论证|论述|阐述"
+      - "深入|深刻|透彻"
+      - "观点|见解|洞察"
+    
+  # 5. 素材融合力 (Material Integration)
+  material_integration:
+    name: "素材融合力"
+    description: "整合和运用参考材料的能力"
+    cluster: "content_strategy"  # 内容策略
+    activation: "conditional"
+    trigger_conditions:
+      - has_materials: true  # Materials字段非空（视是否有输入而定）
+    k_factor: 30
+    keywords: ["材料", "素材", "引用", "参考", "整合", "融合"]
+    patterns:
+      - "根据.*材料|参考.*材料"
+      - "结合.*内容|运用.*素材"
+      - "引用|借鉴"
+    
+  # 6. 事实一致性 (Factual Consistency)
+  factual_consistency:
+    name: "事实一致性"
+    description: "内容的真实性、准确性和防幻觉能力"
+    cluster: "content_strategy"  # 内容策略
+    activation: "conditional"
+    trigger_conditions:
+      - requires_factual: true       # 需要事实准确性
+      - has_materials: true          # 有参考材料时
+      - professional_domain: true    # 专业领域
+    k_factor: 32
+    keywords: ["准确", "真实", "事实", "可靠", "验证"]
+    
+  # ========== 能力簇3：环境适应 ==========
+  # 多维指令遵循、长程一致性、领域术语精准度
+  # 视具体 Prompt 约束而定
+  
+  # 7. 多维指令遵循 (Instruction Following)
+  instruction_following:
+    name: "多维指令遵循"
+    description: "准确理解并执行多个约束条件的能力"
+    cluster: "environment_adaptation"  # 环境适应
+    activation: "conditional"
+    trigger_conditions:
+      - has_requirements: true  # Requirement Types中有任一约束（视具体Prompt约束而定）
+      - multiple_constraints: true  # 多个约束条件
+    k_factor: 30
+    keywords: ["要求", "限制", "约束", "规定", "遵循", "符合"]
+    patterns:
+      - "要求|限制|约束"
+      - "必须|应当|需要"
+      - "按照|根据|遵循"
+    
+  # 8. 长程一致性 (Long-range Consistency)
+  long_range_consistency:
+    name: "长程一致性"
+    description: "超长文本中保持主题、风格和逻辑一致性的能力"
+    cluster: "environment_adaptation"  # 环境适应
+    activation: "conditional"
+    trigger_conditions:
+      - long_context: true  # 输入/输出长度超过阈值(4k)（视具体Prompt约束而定）
+    k_factor: 28
+    keywords: ["一致", "统一", "连贯", "呼应", "长文"]
+    
+  # 9. 领域术语精准度 (Domain Terminology Accuracy)
+  domain_terminology:
+    name: "领域术语精准度"
+    description: "专业领域术语使用的准确性和规范性"
+    cluster: "environment_adaptation"  # 环境适应
+    activation: "conditional"
+    trigger_conditions:
+      - professional_domain: true  # 除Literature & Arts外的专业领域（视具体Prompt约束而定）
+    k_factor: 28
+    keywords: ["术语", "专业", "技术", "规范", "标准"]
+
+# ============================================================
+# 第二部分：领域知识标签（不参与排名求解，仅用于分类和筛选）
+# ============================================================
+
+domain_tags:
+  
+  # 学术与工程
+  academic_engineering:
+    name: "学术与工程"
+    keywords: ["论文", "研究", "学术", "工程", "技术", "科学", "实验"]
+    sub_domains:
+      - "计算机科学"
+      - "人工智能"
+      - "机械工程"
+      - "电子工程"
+      - "材料科学"
+      - "生物医学"
+    
+  # 金融与商业
+  finance_business:
+    name: "金融与商业"
+    keywords: ["金融", "商业", "投资", "市场", "经济", "企业", "管理"]
+    sub_domains:
+      - "投资理财"
+      - "企业管理"
+      - "市场营销"
+      - "财务分析"
+      - "商业策划"
+    
+  # 政治与法律
+  politics_law:
+    name: "政治与法律"
+    keywords: ["政治", "法律", "法规", "政策", "法院", "条例", "宪法"]
+    sub_domains:
+      - "法律法规"
+      - "政策分析"
+      - "国际关系"
+      - "公共管理"
+    
+  # 文学与艺术
+  literature_arts:
+    name: "文学与艺术"
+    keywords: ["文学", "艺术", "小说", "诗歌", "散文", "戏剧", "音乐", "绘画"]
+    sub_domains:
+      - "文学创作"
+      - "文学评论"
+      - "艺术鉴赏"
+      - "影视评论"
+    
+  # 教育
+  education:
+    name: "教育"
+    keywords: ["教育", "教学", "课程", "学习", "培训", "教案", "学生"]
+    sub_domains:
+      - "课程设计"
+      - "教学方法"
+      - "教育理论"
+      - "学习指导"
+    
+  # 广告与营销
+  advertising_marketing:
+    name: "广告与营销"
+    keywords: ["广告", "营销", "推广", "品牌", "宣传", "文案", "策划"]
+    sub_domains:
+      - "广告文案"
+      - "营销策划"
+      - "品牌推广"
+      - "社交媒体"
+    
+# ============================================================
+# 第三部分：语言标签（特殊标签）
+# ============================================================
+
+language_tags:
+  chinese:
+    name: "中文"
+    detection: "auto"  # 自动检测
+    
+  english:
+    name: "英文"
+    detection: "auto"
+    
+  bilingual:
+    name: "双语"
+    keywords: ["中英", "双语", "翻译", "对照"]
+    
+  long_context:
+    name: "长上下文"
+    threshold: 2000  # 字符数阈值
+
+# ============================================================
+# 第四部分：规则识别配置
+# ============================================================
+
+rule_patterns:
+  
+  # 格式相关
+  format_indicators:
+    - pattern: "markdown|MD格式"
+      capability: "format_compliance"
+      confidence: 0.9
+    - pattern: "标题.*目录.*章节"
+      capability: "format_compliance"
+      confidence: 0.85
+    - pattern: "列表|表格|代码块"
+      capability: "format_compliance"
+      confidence: 0.8
+      
+  # 长度相关
+  length_indicators:
+    - pattern: "(\\d+)字"
+      capability: "length_control"
+      confidence: 0.95
+    - pattern: "(\\d+)词"
+      capability: "length_control"
+      confidence: 0.95
+    - pattern: "不少于|不超过|大约"
+      capability: "length_control"
+      confidence: 0.85
+      
+  # 风格相关
+  style_indicators:
+    - pattern: "正式.*风格|学术.*风格"
+      capability: "style_adaptation"
+      confidence: 0.9
+    - pattern: "专业|通俗|口语化"
+      capability: "style_adaptation"
+      confidence: 0.8
+      
+  # 材料相关
+  material_indicators:
+    - pattern: "根据.*材料|参考.*内容"
+      capability: "material_usage"
+      confidence: 0.9
+    - pattern: "阅读.*总结|分析.*文字"
+      capability: "material_usage"
+      confidence: 0.85
+      
+  # 逻辑相关
+  logic_indicators:
+    - pattern: "论证|推理|逻辑"
+      capability: "logic_coherence"
+      confidence: 0.85
+    - pattern: "议论文|辩论|分析"
+      capability: "logic_coherence"
+      confidence: 0.8
+      
+  # 内容深度相关
+  depth_indicators:
+    - pattern: "详细|深入|全面"
+      capability: "content_quality"
+      confidence: 0.8
+    - pattern: "技术细节|专业分析"
+      capability: "content_quality"
+      confidence: 0.85
+
+# ============================================================
+# 第五部分：LLM确认配置
+# ============================================================
+
+llm_verification:
+  model: "gpt-4"  # 或使用本地模型
+  temperature: 0.3
+  max_tokens: 500
+  
+  # 需要LLM确认的情况
+  trigger_conditions:
+    rule_confidence_low: 0.7  # 规则置信度低于此值
+    no_rules_matched: true     # 没有规则匹配
+    conflicting_rules: true    # 规则冲突
+    complex_query: true        # 复杂查询（长度>500字符）
+    
+  # LLM确认的最小置信度
+  min_llm_confidence: 0.6

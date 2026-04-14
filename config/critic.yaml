@@ -1,0 +1,23 @@
+# PairRank-Bench v2 judge configuration
+
+critic:
+  model_path: "gpt-4o-240806"
+  model_id: "gpt-4o-240806"
+  model_name: "gpt-4o-240806"
+  backend: "openai_compatible"
+  api_endpoint: "https://api.modelverse.cn/v1"
+  api_key: "U57l90KLixa47WHa8259Db6d-02c0-4e98-93f4-E91fF2B1"
+  judge_mode: "dynamic_domain_battle"
+  force_winner: true
+  force_json_response: true
+  dynamic_rubric_count: 4
+  temperature: 0.0
+  top_p: 0.9
+  max_tokens: 2000
+  request_timeout_seconds: 180
+  max_query_chars: 3000
+  max_response_chars: 4500
+  max_reasoning_chars: 180
+  dump_raw_response_on_parse_failure: true
+  raw_response_dump_dir: "logs/critic_raw_responses"
+  description: "Use gpt-4o-240806 as the pairwise LLM judge via Modelverse. The judge first builds a domain-aware dynamic rubric from query + domain1 + domain2, then compares response A and response B under that rubric."

@@ -1,0 +1,470 @@
+{
+  "config": {
+    "query_limit": 2,
+    "models": [
+      "ecnu-plus",
+      "gpt-4o",
+      "qwen"
+    ],
+    "db_path": "data/database/pairrank_position_v2.db",
+    "preferred_dimension": ""
+  },
+  "summary": {
+    "queries_used": 2,
+    "matches_attempted": 6,
+    "matches_succeeded": 6,
+    "dimensions_solved": [
+      "content_depth",
+      "domain_terminology",
+      "factual_consistency",
+      "information_density",
+      "instruction_following",
+      "long_range_consistency",
+      "material_integration",
+      "semantic_coherence",
+      "structural_robustness"
+    ]
+  },
+  "matches": [
+    {
+      "match_id": "smoke-1-ecnu-plus-vs-gpt-4o",
+      "query_id": 1,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "material_integration",
+        "content_depth",
+        "factual_consistency",
+        "instruction_following",
+        "domain_terminology",
+        "long_range_consistency"
+      ],
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5399999999999999,
+      "final_confidence": 0.86,
+      "entropy": 0.6899437584583995,
+      "confidence_weight": 0.0630439736581206,
+      "is_consistent": true,
+      "used_for_mle": true,
+      "decision_reason": "high_entropy_tie"
+    },
+    {
+      "match_id": "smoke-1-ecnu-plus-vs-qwen",
+      "query_id": 1,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "material_integration",
+        "content_depth",
+        "factual_consistency",
+        "instruction_following",
+        "domain_terminology",
+        "long_range_consistency"
+      ],
+      "model_a": "ecnu-plus",
+      "model_b": "qwen",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5,
+      "final_confidence": 0.9,
+      "entropy": 0.6931471805599453,
+      "confidence_weight": 0.0,
+      "is_consistent": true,
+      "used_for_mle": false,
+      "decision_reason": "high_entropy_tie"
+    },
+    {
+      "match_id": "smoke-1-gpt-4o-vs-qwen",
+      "query_id": 1,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "material_integration",
+        "content_depth",
+        "factual_consistency",
+        "instruction_following",
+        "domain_terminology",
+        "long_range_consistency"
+      ],
+      "model_a": "gpt-4o",
+      "model_b": "qwen",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5,
+      "final_confidence": 0.9,
+      "entropy": 0.6931471805599453,
+      "confidence_weight": 0.0,
+      "is_consistent": true,
+      "used_for_mle": false,
+      "decision_reason": "high_entropy_tie"
+    },
+    {
+      "match_id": "smoke-2-ecnu-plus-vs-gpt-4o",
+      "query_id": 2,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "factual_consistency",
+        "domain_terminology"
+      ],
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5,
+      "final_confidence": 0.925,
+      "entropy": 0.6931471805599453,
+      "confidence_weight": 0.0,
+      "is_consistent": true,
+      "used_for_mle": false,
+      "decision_reason": "high_entropy_tie"
+    },
+    {
+      "match_id": "smoke-2-ecnu-plus-vs-qwen",
+      "query_id": 2,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "factual_consistency",
+        "domain_terminology"
+      ],
+      "model_a": "ecnu-plus",
+      "model_b": "qwen",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5399999999999999,
+      "final_confidence": 0.86,
+      "entropy": 0.6899437584583995,
+      "confidence_weight": 0.0630439736581206,
+      "is_consistent": true,
+      "used_for_mle": true,
+      "decision_reason": "high_entropy_tie"
+    },
+    {
+      "match_id": "smoke-2-gpt-4o-vs-qwen",
+      "query_id": 2,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "factual_consistency",
+        "domain_terminology"
+      ],
+      "model_a": "gpt-4o",
+      "model_b": "qwen",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5399999999999999,
+      "final_confidence": 0.86,
+      "entropy": 0.6899437584583995,
+      "confidence_weight": 0.0630439736581206,
+      "is_consistent": true,
+      "used_for_mle": true,
+      "decision_reason": "high_entropy_tie"
+    }
+  ],
+  "leaderboards": {
+    "content_depth": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 3.8789473099880176,
+        "display_score": 387.8947309988018,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "qwen",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "gpt-4o",
+        "beta_score": -3.8789473099880176,
+        "display_score": -387.8947309988018,
+        "win_rate": 0.0,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      }
+    ],
+    "domain_terminology": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 11.487210174815939,
+        "display_score": 1148.721017481594,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "gpt-4o",
+        "beta_score": 0.4868039660497766,
+        "display_score": 48.68039660497766,
+        "win_rate": 0.25,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "qwen",
+        "beta_score": -11.974014140865716,
+        "display_score": -1197.4014140865715,
+        "win_rate": 0.0,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      }
+    ],
+    "factual_consistency": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 11.487210174815939,
+        "display_score": 1148.721017481594,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "gpt-4o",
+        "beta_score": 0.4868039660497766,
+        "display_score": 48.68039660497766,
+        "win_rate": 0.25,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "qwen",
+        "beta_score": -11.974014140865716,
+        "display_score": -1197.4014140865715,
+        "win_rate": 0.0,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      }
+    ],
+    "information_density": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 11.487210174815939,
+        "display_score": 1148.721017481594,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "gpt-4o",
+        "beta_score": 0.4868039660497766,
+        "display_score": 48.68039660497766,
+        "win_rate": 0.25,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "qwen",
+        "beta_score": -11.974014140865716,
+        "display_score": -1197.4014140865715,
+        "win_rate": 0.0,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      }
+    ],
+    "instruction_following": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 3.8789473099880176,
+        "display_score": 387.8947309988018,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "qwen",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "gpt-4o",
+        "beta_score": -3.8789473099880176,
+        "display_score": -387.8947309988018,
+        "win_rate": 0.0,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      }
+    ],
+    "long_range_consistency": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 3.8789473099880176,
+        "display_score": 387.8947309988018,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "qwen",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "gpt-4o",
+        "beta_score": -3.8789473099880176,
+        "display_score": -387.8947309988018,
+        "win_rate": 0.0,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      }
+    ],
+    "material_integration": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 3.8789473099880176,
+        "display_score": 387.8947309988018,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "qwen",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 4,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "gpt-4o",
+        "beta_score": -3.8789473099880176,
+        "display_score": -387.8947309988018,
+        "win_rate": 0.0,
+        "tie_rate": 0.75,
+        "match_count": 4,
+        "confidence_level": "low"
+      }
+    ],
+    "semantic_coherence": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 11.487210174815939,
+        "display_score": 1148.721017481594,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "gpt-4o",
+        "beta_score": 0.4868039660497766,
+        "display_score": 48.68039660497766,
+        "win_rate": 0.25,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "qwen",
+        "beta_score": -11.974014140865716,
+        "display_score": -1197.4014140865715,
+        "win_rate": 0.0,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      }
+    ],
+    "structural_robustness": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-plus",
+        "beta_score": 11.487210174815939,
+        "display_score": 1148.721017481594,
+        "win_rate": 0.25,
+        "tie_rate": 0.75,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "gpt-4o",
+        "beta_score": 0.4868039660497766,
+        "display_score": 48.68039660497766,
+        "win_rate": 0.25,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "qwen",
+        "beta_score": -11.974014140865716,
+        "display_score": -1197.4014140865715,
+        "win_rate": 0.0,
+        "tie_rate": 0.625,
+        "match_count": 8,
+        "confidence_level": "low"
+      }
+    ]
+  }
+}

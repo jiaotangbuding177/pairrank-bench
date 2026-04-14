@@ -1,0 +1,331 @@
+{
+  "started_at": "2026-04-13T17:58:20.957439",
+  "updated_at": "2026-04-13T18:07:39.648948",
+  "db_path": "D:\\cv-hw\\WritingBench-main\\pairrank-bench\\data\\database\\pairrank_full_eval_clean.db",
+  "models": [
+    "ecnu-plus",
+    "gpt-4o",
+    "qwen",
+    "deepseekr1"
+  ],
+  "target_query_ids": [
+    179,
+    237,
+    362,
+    385,
+    598,
+    705,
+    784,
+    817
+  ],
+  "missing_before": [
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 179,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 179,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 179,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 237,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 237,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 237,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 237,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 362,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 362,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 385,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 385,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 385,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 598,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 598,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 598,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 705,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 705,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 705,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 705,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 784,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 817,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    }
+  ],
+  "attempted": 27,
+  "succeeded": 12,
+  "failed": 15,
+  "failures": [
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 179,
+      "model_a": "gpt-4o",
+      "model_b": "qwen",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 179,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 179,
+      "model_a": "qwen",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 237,
+      "model_a": "qwen",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 598,
+      "model_a": "gpt-4o",
+      "model_b": "qwen",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 598,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 598,
+      "model_a": "qwen",
+      "model_b": "deepseekr1",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 705,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o",
+      "reason": "execute_match_returned_none"
+    },
+    {
+      "query_id": 705,
+      "model_a": "gpt-4o",
+      "model_b": "qwen",
+      "reason": "execute_match_returned_none"
+    }
+  ],
+  "finished_at": "2026-04-13T18:07:39.648969",
+  "missing_after": [
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 179,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 179,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 179,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 179,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 237,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 598,
+      "model_a": "ecnu-plus",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 598,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    },
+    {
+      "query_id": 598,
+      "model_a": "gpt-4o",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 598,
+      "model_a": "qwen",
+      "model_b": "deepseekr1"
+    },
+    {
+      "query_id": 705,
+      "model_a": "ecnu-plus",
+      "model_b": "gpt-4o"
+    },
+    {
+      "query_id": 705,
+      "model_a": "gpt-4o",
+      "model_b": "qwen"
+    }
+  ]
+}

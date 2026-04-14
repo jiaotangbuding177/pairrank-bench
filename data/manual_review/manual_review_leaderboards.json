@@ -1,0 +1,380 @@
+{
+  "content_depth": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.9442927161883433,
+      "display_score": 94.42927161883433,
+      "win_rate": 0.7705544933078394,
+      "tie_rate": 0.0,
+      "match_count": 2092,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "deepseekr1",
+      "beta_score": 0.06562989798431865,
+      "display_score": 6.562989798431865,
+      "win_rate": 0.5081184336198663,
+      "tie_rate": 0.0,
+      "match_count": 2094,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "gpt-4o",
+      "beta_score": -0.2904758904470367,
+      "display_score": -29.04758904470367,
+      "win_rate": 0.42488038277511964,
+      "tie_rate": 0.0,
+      "match_count": 2090,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.7194467237256252,
+      "display_score": -71.94467237256252,
+      "win_rate": 0.29636711281070743,
+      "tie_rate": 0.0,
+      "match_count": 2092,
+      "confidence_level": "high"
+    }
+  ],
+  "domain_terminology": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.631746471259937,
+      "display_score": 63.1746471259937,
+      "win_rate": 0.6956144159791576,
+      "tie_rate": 0.0,
+      "match_count": 4606,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-4o",
+      "beta_score": 0.0100285240276017,
+      "display_score": 1.00285240276017,
+      "win_rate": 0.5082536924413553,
+      "tie_rate": 0.0,
+      "match_count": 4604,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "deepseekr1",
+      "beta_score": -0.17399669055949424,
+      "display_score": -17.399669055949424,
+      "win_rate": 0.4348958333333333,
+      "tie_rate": 0.0,
+      "match_count": 4608,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.4677783047280445,
+      "display_score": -46.777830472804446,
+      "win_rate": 0.3612679114198871,
+      "tie_rate": 0.0,
+      "match_count": 4606,
+      "confidence_level": "high"
+    }
+  ],
+  "factual_consistency": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.6348312297706034,
+      "display_score": 63.48312297706033,
+      "win_rate": 0.6964897260273972,
+      "tie_rate": 0.0,
+      "match_count": 4672,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-4o",
+      "beta_score": -0.0003710623350365326,
+      "display_score": -0.03710623350365326,
+      "win_rate": 0.5053533190578159,
+      "tie_rate": 0.0,
+      "match_count": 4670,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "deepseekr1",
+      "beta_score": -0.1592833082474182,
+      "display_score": -15.92833082474182,
+      "win_rate": 0.43945228925973473,
+      "tie_rate": 0.0,
+      "match_count": 4674,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.47517685918814856,
+      "display_score": -47.517685918814855,
+      "win_rate": 0.3587328767123288,
+      "tie_rate": 0.0,
+      "match_count": 4672,
+      "confidence_level": "high"
+    }
+  ],
+  "information_density": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.6173070331215129,
+      "display_score": 61.73070331215129,
+      "win_rate": 0.691613765452723,
+      "tie_rate": 0.0,
+      "match_count": 5986,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-4o",
+      "beta_score": 0.014836571930274668,
+      "display_score": 1.4836571930274667,
+      "win_rate": 0.5096925133689839,
+      "tie_rate": 0.0,
+      "match_count": 5984,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "deepseekr1",
+      "beta_score": -0.14027669449140195,
+      "display_score": -14.027669449140195,
+      "win_rate": 0.4447043100567992,
+      "tie_rate": 0.0,
+      "match_count": 5986,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.4918669105603856,
+      "display_score": -49.18669105603856,
+      "win_rate": 0.3539438502673797,
+      "tie_rate": 0.0,
+      "match_count": 5984,
+      "confidence_level": "high"
+    }
+  ],
+  "instruction_following": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.9238249994973604,
+      "display_score": 92.38249994973604,
+      "win_rate": 0.7672268907563026,
+      "tie_rate": 0.0,
+      "match_count": 2380,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "deepseekr1",
+      "beta_score": 0.0394993454349364,
+      "display_score": 3.9499345434936397,
+      "win_rate": 0.4995801847187238,
+      "tie_rate": 0.0,
+      "match_count": 2382,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "gpt-4o",
+      "beta_score": -0.2894777053644595,
+      "display_score": -28.94777053644595,
+      "win_rate": 0.4247266610597141,
+      "tie_rate": 0.0,
+      "match_count": 2378,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.6738466395678374,
+      "display_score": -67.38466395678374,
+      "win_rate": 0.30840336134453783,
+      "tie_rate": 0.0,
+      "match_count": 2380,
+      "confidence_level": "high"
+    }
+  ],
+  "long_range_consistency": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.6054244563701117,
+      "display_score": 60.54244563701117,
+      "win_rate": 0.6875773834089971,
+      "tie_rate": 0.0,
+      "match_count": 4846,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-4o",
+      "beta_score": 0.03616439125201987,
+      "display_score": 3.6164391252019867,
+      "win_rate": 0.5165152766308836,
+      "tie_rate": 0.0,
+      "match_count": 4844,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "deepseekr1",
+      "beta_score": -0.10655064369942323,
+      "display_score": -10.655064369942323,
+      "win_rate": 0.45503300330033003,
+      "tie_rate": 0.0,
+      "match_count": 4848,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.5350382039227084,
+      "display_score": -53.50382039227084,
+      "win_rate": 0.34089971110193973,
+      "tie_rate": 0.0,
+      "match_count": 4846,
+      "confidence_level": "high"
+    }
+  ],
+  "material_integration": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.8913368737286841,
+      "display_score": 89.13368737286841,
+      "win_rate": 0.7603305785123967,
+      "tie_rate": 0.0,
+      "match_count": 726,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "deepseekr1",
+      "beta_score": 0.0636957651951379,
+      "display_score": 6.36957651951379,
+      "win_rate": 0.5041322314049587,
+      "tie_rate": 0.0,
+      "match_count": 726,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "gpt-4o",
+      "beta_score": -0.27312085620529425,
+      "display_score": -27.312085620529423,
+      "win_rate": 0.4297520661157025,
+      "tie_rate": 0.0,
+      "match_count": 726,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.6819117827185276,
+      "display_score": -68.19117827185276,
+      "win_rate": 0.30578512396694213,
+      "tie_rate": 0.0,
+      "match_count": 726,
+      "confidence_level": "high"
+    }
+  ],
+  "semantic_coherence": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.6173070331215129,
+      "display_score": 61.73070331215129,
+      "win_rate": 0.691613765452723,
+      "tie_rate": 0.0,
+      "match_count": 5986,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-4o",
+      "beta_score": 0.014836571930274668,
+      "display_score": 1.4836571930274667,
+      "win_rate": 0.5096925133689839,
+      "tie_rate": 0.0,
+      "match_count": 5984,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "deepseekr1",
+      "beta_score": -0.14027669449140195,
+      "display_score": -14.027669449140195,
+      "win_rate": 0.4447043100567992,
+      "tie_rate": 0.0,
+      "match_count": 5986,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.4918669105603856,
+      "display_score": -49.18669105603856,
+      "win_rate": 0.3539438502673797,
+      "tie_rate": 0.0,
+      "match_count": 5984,
+      "confidence_level": "high"
+    }
+  ],
+  "structural_robustness": [
+    {
+      "rank": 1,
+      "model_name": "ecnu-plus",
+      "beta_score": 0.6173070331215129,
+      "display_score": 61.73070331215129,
+      "win_rate": 0.691613765452723,
+      "tie_rate": 0.0,
+      "match_count": 5986,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 2,
+      "model_name": "gpt-4o",
+      "beta_score": 0.014836571930274668,
+      "display_score": 1.4836571930274667,
+      "win_rate": 0.5096925133689839,
+      "tie_rate": 0.0,
+      "match_count": 5984,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 3,
+      "model_name": "deepseekr1",
+      "beta_score": -0.14027669449140195,
+      "display_score": -14.027669449140195,
+      "win_rate": 0.4447043100567992,
+      "tie_rate": 0.0,
+      "match_count": 5986,
+      "confidence_level": "high"
+    },
+    {
+      "rank": 4,
+      "model_name": "qwen",
+      "beta_score": -0.4918669105603856,
+      "display_score": -49.18669105603856,
+      "win_rate": 0.3539438502673797,
+      "tie_rate": 0.0,
+      "match_count": 5984,
+      "confidence_level": "high"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+# PairRank-Bench v2 evaluation model registry
+
+providers:
+  ecnu_openapi:
+    type: openai_compatible
+    api_endpoint: "https://chat.ecnu.edu.cn/open/api/v1"
+    api_key: "sk-da24e944c2f64ca6b847353338a8577e"
+    description: "ECNU OpenAI-compatible API provider"
+
+  gpt4o_openapi:
+    type: openai_compatible
+    api_endpoint: "https://api.mjdjourney.cn/v1"
+    api_key: "sk-dGKyoHbt8fwWdQ37344e3945B936439791D7994535279b65"
+    description: "GPT-4o compatible API provider"
+
+  qwen_openapi:
+    type: openai_compatible
+    api_endpoint: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    api_key: "sk-769e6335a8bb462fad312e949ec99bd7"
+    description: "Qwen DashScope compatible API provider"
+
+model_registry:
+  evaluation_models:
+    - name: "ecnu-plus"
+      provider: "ecnu_openapi"
+      model_id: "ecnu-plus"
+      enabled: true
+      family: "ecnu"
+      description: "ECNU Plus model"
+
+    - name: "gpt-4o"
+      provider: "gpt4o_openapi"
+      model_id: "gpt-4o"
+      enabled: true
+      family: "openai"
+      description: "GPT-4o model"
+
+    - name: "o1preview"
+      provider: "gpt4o_openapi"
+      model_id: "o1-preview"
+      enabled: false
+      family: "openai"
+      description: "OpenAI o1-preview model"
+
+    - name: "qwen"
+      provider: "qwen_openapi"
+      model_id: "qwen-max"
+      enabled: true
+      family: "qwen"
+      description: "Qwen model via DashScope"
+
+    - name: "deepseekr1"
+      provider: "qwen_openapi"
+      model_id: "deepseek-r1"
+      enabled: true
+      family: "deepseek"
+      description: "DeepSeek R1 model via DashScope"
+
+generation_config:
+  temperature: 0.7
+  top_p: 0.9
+  top_k: null
+  max_tokens: 2048
+  stop: []
+  presence_penalty: 0.0
+  frequency_penalty: 0.0
+  seed: 42
+  seed_enabled: true
+  n: 1
+  config_version: "2.0"
+  description: "PairRank-Bench v2 standard generation configuration"

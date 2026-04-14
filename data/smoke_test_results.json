@@ -1,0 +1,347 @@
+{
+  "config": {
+    "query_limit": 1,
+    "models": [
+      "ecnu-max",
+      "ecnu-plus",
+      "ecnu-turbo"
+    ],
+    "db_path": "data/database/pairrank_smoke_test.db",
+    "preferred_dimension": ""
+  },
+  "summary": {
+    "queries_used": 1,
+    "matches_attempted": 3,
+    "matches_succeeded": 1,
+    "dimensions_solved": [
+      "content_depth",
+      "domain_terminology",
+      "factual_consistency",
+      "information_density",
+      "instruction_following",
+      "long_range_consistency",
+      "material_integration",
+      "semantic_coherence",
+      "structural_robustness"
+    ]
+  },
+  "matches": [
+    {
+      "match_id": "smoke-1-ecnu-plus-vs-ecnu-turbo",
+      "query_id": 1,
+      "sampled_dimension": "semantic_coherence",
+      "active_dimensions": [
+        "semantic_coherence",
+        "structural_robustness",
+        "information_density",
+        "material_integration",
+        "content_depth",
+        "factual_consistency",
+        "instruction_following",
+        "domain_terminology",
+        "long_range_consistency"
+      ],
+      "model_a": "ecnu-plus",
+      "model_b": "ecnu-turbo",
+      "outcome": "tie",
+      "final_winner": "TIE",
+      "final_preference_prob": 0.5,
+      "final_confidence": 0.425,
+      "entropy": 0.6931471805599453,
+      "confidence_weight": 0.0,
+      "is_consistent": false,
+      "used_for_mle": false,
+      "decision_reason": "inconsistent_bidirectional_judgment"
+    }
+  ],
+  "leaderboards": {
+    "content_depth": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "domain_terminology": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "factual_consistency": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "information_density": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "instruction_following": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "long_range_consistency": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "material_integration": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "semantic_coherence": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ],
+    "structural_robustness": [
+      {
+        "rank": 1,
+        "model_name": "ecnu-max",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 2,
+        "model_name": "ecnu-plus",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 3,
+        "confidence_level": "low"
+      },
+      {
+        "rank": 3,
+        "model_name": "ecnu-turbo",
+        "beta_score": 0.0,
+        "display_score": 0.0,
+        "win_rate": 0.0,
+        "tie_rate": 1.0,
+        "match_count": 2,
+        "confidence_level": "low"
+      }
+    ]
+  }
+}
